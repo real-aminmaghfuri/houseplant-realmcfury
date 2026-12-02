@@ -2,7 +2,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const LINE = "I've gone from statement plant to witness statement. The soil can testify.";
+const LINE = "I've gone from statement plant to witness statement. My thirst wrote the charges.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
 mkdirSync(outDir, { recursive: true });
