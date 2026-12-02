@@ -6,9 +6,9 @@
 
 One-line entry for the make.fun bounty "The Houseplant's Complaint, One Line" — the houseplant's complaint to its owner after a week without water, in a single line.
 
-Entry line (12 words, 74 bytes):
+Entry line (13 words, 81 bytes):
 
-> I've gone from statement plant to witness statement. The soil can testify.
+> I've gone from statement plant to witness statement. My thirst wrote the charges.
 
 The program (`main.ts`, Node 22, stdlib only) writes the line to `$MAKEFUN_OUTPUT_DIR/entry.txt` — deterministic, no network, no clock, no randomness.
 
